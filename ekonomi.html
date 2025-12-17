@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #1e3a8a;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+        }
+        .news {
+            background: #fff;
+            padding: 25px;
+            border-radius: 5px;
+        }
+        .news h2 {
+            margin-top: 0;
+        }
+        .news p {
+            line-height: 1.7;
+            text-align: justify;
+        }
+        .news img {
+            border-radius: 5px;
+        }
+
+        /* layout gambar kiri - teks kanan */
+        .intro-flex {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            align-items: flex-start;
+        }
+        .intro-flex img {
+            width: 40%;
+            max-width: 400px;
+            object-fit: cover;
+        }
+        .intro-flex p {
+            width: 60%;
+        }
+
+        /* responsive biar HP tetap rapi */
+        @media (max-width: 768px) {
+            .intro-flex {
+                flex-direction: column;
+            }
+            .intro-flex img,
+            .intro-flex p {
+                width: 100%;
+            }
+        }
+
+        footer {
+            background: #111827;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Reno News</h1>
+    <p>Update berita terbaru dan terpercaya</p>
+</header>
+
+<!-- Navigasi dihapus karena hanya satu halaman artikel -->
+
+<div class="container">
+    <main>
+        <article class="news">
+            <h1>Fenomena Anak Muda Menganggur</h1>
+            <small>Oleh : Reno Dzikry Ramadhan</small>
+
+            <!-- Blok gambar kiri, teks kanan -->
+            <div class="intro-flex">
+                <img src="081736200-1660125363-1280-856.jpg" alt="Ilustrasi Pengangguran Anak Muda" style="display: block; margin: 30px auto; width: 70%;">
+                <p>
+                    Isu ketenagakerjaan sangat penting diperhatikan. Masalah ini menyangkut masa depan ekonomi dan kesejahteraan sosial. Salah satu isu tersebut yakni tingginya pengangguran. Tingginya pengangguran dapat menimbulkan berbagai macam masalah. Mulai dari kemiskinan, ketidakstabilan ekonomi rumah tangga, hingga berpotensi meningkatkan kriminalitas. Khususnya pada generasi muda yang merupakan generasi produktif sebagai calon penerus, pengangguran ini bukan hanya persoalan ekonomi, tetapi juga menyangkut harapan hidup, pengembangan karier, dan kontribusi terhadap pembangunan nasional.
+                </p>
+            </div>
+
+            <p>
+                Isu ketenagakerjaan sangat penting diperhatikan. Masalah ini menyangkut masa depan ekonomi dan kesejahteraan sosial. Salah satu isu tersebut yakni tingginya pengangguran. Tingginya pengangguran dapat menimbulkan berbagai macam masalah. Mulai dari kemiskinan, ketidakstabilan ekonomi rumah tangga, hingga berpotensi meningkatkan kriminalitas. Khususnya pada generasi muda yang merupakan generasi produktif sebagai calon penerus, pengangguran ini bukan hanya persoalan ekonomi, tetapi juga menyangkut harapan hidup, pengembangan karier, dan kontribusi terhadap pembangunan nasional.
+            </p>
+
+            <p>
+                Oleh karena itu, penting bagi kita semua memahami kondisi pengangguran di usia muda ini. Supaya ke depannya bisa menjadi pertimbangan dalam merumuskan kebijakan ketenagakerjaan, pendidikan dan pelatihan, serta strategi dalam upaya pengembangan sumber daya manusia di Indonesia.
+            </p>
+
+            <p>
+                Isu mengenai pengangguran di usia muda ini penting diangkat karena fase ini merupakan fase peralihan dari sekolah ke dunia kerja. Jika pada fase ini banyak yang gagal mendapatkan pekerjaan, ini bukan hanya berdampak pada individu, melainkan produktivitas nasional juga terkena dampaknya. Meskipun secara keseluruhan beberapa tahun belakangan menunjukkan penurunan angka pengangguran, kelompok usia muda masih menunjukkan tingkat pengangguran yang relatif tinggi dibandingkan dengan kelompok usia di atasnya.
+            </p>
+
+            <!-- Gambar di tengah artikel -->
+            <img src="tpt.png" alt="Data Pengangguran Usia Muda" style="display: block; margin: 30px auto; width: 45%;">
+
+            <p>
+                Secara naratif, fenomena pengangguran usia muda berarti sebagian besar penganggur di Indonesia adalah mereka yang berusia 15–24 tahun. Hal ini menunjukkan bahwa banyak lulusan sekolah dan perguruan tinggi, atau mereka yang baru memasuki angkatan kerja, belum mendapatkan kesempatan bekerja. Kelompok ini terdampak karena kurangnya pengalaman, tingginya persaingan, serta adanya kesenjangan antara kurikulum pendidikan dengan kebutuhan industri.
+            </p>
+
+            <p>
+                Sebagian kelompok usia muda ini juga belum stabil secara ekonomi, sehingga rentan terhadap ketidakpastian dan pengangguran jangka panjang. Pada skala makroekonomi, jika banyak generasi muda gagal terserap sebagai tenaga kerja, maka Indonesia berpotensi kehilangan peluang dalam memanfaatkan bonus demografi secara optimal.
+            </p>
+
+            <p>
+                Dari kondisi tersebut dapat disimpulkan bahwa pengangguran usia muda masih menjadi tantangan serius. Solusi yang dapat dilakukan antara lain penyesuaian kurikulum pendidikan dengan kebutuhan industri, perluasan kesempatan magang, kerja sama antara lembaga pendidikan dan dunia industri, serta mendorong generasi muda untuk mengikuti program peningkatan keterampilan (upskilling).
+            </p>
+
+            <p>
+                Sebagai penutup, fenomena pengangguran usia muda menegaskan pentingnya upaya berkelanjutan dalam memperkuat keterampilan, pengalaman kerja, dan kesiapan mental generasi muda. Dengan langkah yang tepat, generasi muda diharapkan dapat terserap lebih baik di pasar kerja dan menjadi kekuatan produktif bagi pembangunan nasional.
+            </p>
+        </article>
+    </main>
+
+    <!-- Sidebar dihapus agar fokus ke satu artikel -->
+</div>
+
+<footer>
+    <p>&copy; 2025 Reno News | Keperluan Tugas Ekonomi  </p>
+</footer>
+
+</body>
+</html>
